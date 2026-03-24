@@ -11,4 +11,4 @@ with Diagram(
         outformat="png",
         direction="LR"
     ):
-    ELB("lb") >> EC2("web")
+    ELB("lb") >> EC2("web") >> RDS("userdb")
