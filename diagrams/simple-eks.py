@@ -6,7 +6,8 @@ from diagrams.k8s.network import Ingress, Service
 from diagrams.k8s.compute import Pod
 from diagrams.k8s.storage import PV, PVC, StorageClass
 
-with Diagram("Grouped Workers",
+with Diagram(
+    "Simple EKS Architecture",
     filename="output/simple_eks",
     outformat="png",
     show=False, 
